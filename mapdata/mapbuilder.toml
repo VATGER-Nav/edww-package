@@ -45,11 +45,6 @@ type = "kml"
 source = "kml/EDDW.kml"
 root = "EDDW"
 
-[data.edvk_kml]
-type = "kml"
-source = "kml/EDVK.kml"
-root = "EDVK"
-
 [data.edxw_kml]
 type = "kml"
 source = "kml/EDXW.kml"

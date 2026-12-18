@@ -16,12 +16,12 @@ STYLE:solid
 {% endfor %}
 
 //APRON 2
-{% for stand in ['201', '201L', '201R', '202', '202L', '202R', '204', '205L', '215', '216L', '216N', '216R', '217L', '217N', '217R', '218L', '218N', '218R', '219L', '219N', '219R', '220', '220L', '220R', '247L', '247R', '248L', '248R'] %}
+{% for stand in ['201', '201L', '201R', '202', '203', '204', '205', '206', '207', '208', '209', '215', '215L','215R', '216L', '216N', '216R', '217L', '217N', '217R', '218L', '218N', '218R', '219L', '219N', '219R', '220', '220L', '220R', '247L', '247R', '248L', '248R'] %}
     {{- data.edhi['GuidanceLineByDesig'][ stand | string ] | join_segments | to_line(stand) }}
 {% endfor %}
 
 //APRON 2 STAND
-{% for stand in ['STAND 203', 'STAND 204',  'STAND 204L', 'STAND 204R', 'STAND 205', 'STAND 205L', 'STAND 205R', 'STAND 216L', 'STAND 216R', 'STAND 217L', 'STAND 217R', 'STAND 218L', 'STAND 218R', 'STAND 219L', 'STAND 219R', 'STAND 219N', 'STAND 220', 'STAND 247', 'STAND 248'] %}
+{% for stand in ['STAND 215', 'STAND 216L', 'STAND 216R', 'STAND 217L', 'STAND 217R', 'STAND 218L', 'STAND 218R', 'STAND 219L', 'STAND 219R', 'STAND 219N', 'STAND 220', 'STAND 247', 'STAND 248'] %}
     {{- data.edhi['GuidanceLineByDesig'][ stand | string ] | join_segments | to_line(stand) }}
 {% endfor %}
 

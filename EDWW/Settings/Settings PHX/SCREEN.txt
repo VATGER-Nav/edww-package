@@ -25,7 +25,7 @@ m_ShowArrivalPlanes:1
 m_ShowDeparturePlanes:1
 m_ShowOverflightPlanes:1
 SET_ShowTrackingPlanes:0
-m_METARList:1
+m_METARList:0
 m_ShowTitleMetar:1
 m_ConnectSELtoSIL:0
 m_ConnectDEPtoSEL:0
@@ -52,7 +52,7 @@ m_ShowTooltips:1
 m_OnTheGroundAltitude:5000
 m_OnTheGroundSpeed:50
 m_ShowCdtOnCflCheck:0
-m_ShowTsVccsMiniControl:1
+m_ShowTsVccsMiniControl:0
 ScenarioEditorX:0
 ScenarioEditorY:0
 m_ShowSTARControllers:1

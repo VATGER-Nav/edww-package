@@ -52,7 +52,7 @@ m_ShowTooltips:1
 m_OnTheGroundAltitude:2000
 m_OnTheGroundSpeed:35
 m_ShowCdtOnCflCheck:0
-m_ShowTsVccsMiniControl:1
+m_ShowTsVccsMiniControl:0
 ScenarioEditorX:101
 ScenarioEditorY:582
 m_ShowSTARControllers:1
